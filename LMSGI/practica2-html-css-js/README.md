@@ -35,9 +35,10 @@ Las siguientes etiquetas son las que he utilizado para poder crear el campo de *
 > -  **`placeholder`**: Muestra un ejemplo dentro de la casilla.
 > -   **`required`**: Obliga a rellenar el campo.
 
-    Y los suhintes para crear el bóton
+Y los siguientes para crear el bóton
 
 > -  **`input`**: Crea un elemento del formulario.
 > -   **`type="submit"`**: Crea un bóton para poder envíar el formulario, con los datos que ha puesto el usuario.
 > -    **`values= "Desar"`**: Pone el texto que aparecerá en el bóton.
+
   ![Imagen del formulario](formulario.PNG)
