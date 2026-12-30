@@ -8,6 +8,7 @@ Al principio de la página hay un apartado explicativo del mi nombre y mi horari
 
 ### Mi horario
 He creado un tabla donde pone todo mi horario con todas las asignaturas y horarios. 
+
 > - **`<table>`**: Indicamos que vamos a crear una tabla.
 > - **`<tbody>`**: Contiene los horarios y las asingnaturas.
 > - **`<thead>`**: Contiene los días de las semanas.
@@ -18,3 +19,25 @@ He creado un tabla donde pone todo mi horario con todas las asignaturas y horari
 También he utilizado  **`<class>`** para identificar las asignaturas y poder aplicar el color con el CSS. He organizado el horario por filas (horas) y columnas (días).
 
 ![Imagen de mi horario](tabla.PNG)
+
+### Datos de contacto 
+
+He creado un pequeño formulario para que el usuario pueda enviar sus datos con un botón, para poder enviarlo. 
+
+>  - **`<form>`**: Indica que empezamos ha crear el formulario.
+>  - **`action="recollir-dades.html"`**: Indica a que página enviamos los datos que introduce el usuario.
+
+Las siguientes etiquetas son las que he utilizado para poder crear el campo de **Nombre completo** y **Correo eletronico**.
+
+> - **`<label>`**: Crea el texto que identifica el campo.
+> - **`<br>`**: Hace un salto de línea.
+> - **`<input>`**: Para escribir.
+> -  **`placeholder`**: Muestra un ejemplo dentro de la casilla.
+> -   **`required`**: Obliga a rellenar el campo.
+
+    Y los suhintes para crear el bóton
+
+> -  **`input`**: Crea un elemento del formulario.
+> -   **`type="submit"`**: Crea un bóton para poder envíar el formulario, con los datos que ha puesto el usuario.
+> -    **`values= "Desar"`**: Pone el texto que aparecerá en el bóton.
+  ![Imagen del formulario](formulario.PNG)
