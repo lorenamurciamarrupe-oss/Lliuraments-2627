@@ -52,3 +52,24 @@ Parte 1:
 Parte 2: 
   ![Imagen del resultado final](resultadofinal-2.PNG)
 
+## Recollir-dades.html
+
+Es la página donde aparecen los datos que ha introducido el usuario en nuestro **`<index.hmtl>`**.
+
+> - **`<!DOCTYPE html>`**: Indica que el documento utiliza HMTL 5.
+> - **`<html lang= "ca">`**: Indica que la página está en catalán.
+> - **`<head>`**: Contiene información de la página.
+> - **`<meta charset="UTF-8">`**: Nos va a permitir que en nuestra página pueda contener caracteres especiales.
+> - **`<title>Dades</title>`**: Pone el título de la página.
+
+Para el contenido de la página, he utilizado las siguientes etiquetas:
+
+> - **`<body>`**: Contiene lo que va a mostrar la página.
+> - **`<h1>`**: Crea un título.
+> - **`<h2>`**: Crea un subtítulo.
+> - **`<hr>`**: Separa contenido.
+> - **`id="resultat-nom"`**: Indentificar para el JavaScript.
+> - **`<a>`**: Crea un enlace.
+> - **`href="index.html"`**: Indica a la página que volverá el enlace.
+
+  ![Imagen de los datos recogidos](dadesrecollides.PNG)
