@@ -45,9 +45,10 @@ Y los siguientes para crear el bóton
 
 ### Resultado final 
 
+Parte 1:
   ![Imagen del resultado final](resultadofinal-1.PNG)
 
 
-  
+Parte 2: 
   ![Imagen del resultado final](resultadofinal-2.PNG)
 
